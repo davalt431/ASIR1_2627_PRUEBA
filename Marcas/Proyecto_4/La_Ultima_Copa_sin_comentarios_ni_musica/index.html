@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html data-bs-theme="dark" lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   La Última Copa | Nochevieja 2027
+  </title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="css/estilos.css" rel="stylesheet"/>
+ </head>
+ <body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary sticky-top">
+   
+   <div class="container">
+    
+    <a class="navbar-brand fw-bold text-warning d-flex align-items-center" href="index.html">
+     <img src="img/logo.jpg" alt="Logo" height="50" class="me-2">
+     <span>La Última Copa</span>
+    </a>
+    
+    <button aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#menuPrincipal" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+     <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+      <li class="nav-item">
+       
+       <a class="nav-link active text-warning" href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="local.html">
+        El local
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="carta.html">
+        Carta de Nochevieja
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="nochevieja.html">
+        Fiesta de Nochevieja
+       </a>
+      </li>
+      <li class="nav-item ms-lg-3">
+       
+       <a class="btn btn-warning fw-bold btn-sm px-3" href="reservas.html">
+        Reservar Entrada
+       </a>
+      </li>
+     </ul>
+    </div>
+    
+    <div class="dropdown ms-lg-3 notranslate">
+     <button class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="dropdown" type="button">
+      <i class="bi bi-globe">
+      </i>
+      Idioma / Language
+     </button>
+     <div class="dropdown-menu dropdown-menu-end p-3">
+      <div id="google_translate_element" style="display:none">
+      </div>
+      <div class="d-grid gap-1 mt-2">
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('es')" type="button">
+        Español
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('en')" type="button">
+        Inglés
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('zh-CN')" type="button">
+        Chino
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('hi')" type="button">
+        Hindi
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('ar')" type="button">
+        Árabe
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('ru')" type="button">
+        Ruso
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('fr')" type="button">
+        Francés
+       </button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </nav>
+  
+  <header class="hero-templo d-flex align-items-center text-center">
+   <div class="container py-5">
+    
+    <span class="badge rounded-pill bg-warning text-dark mb-3 px-3 py-2 fw-bold">
+     NOCHEVIEJA · 31 DE DICIEMBRE 2026 · 22:30 H
+    </span>
+    
+    <h1 class="display-4 fw-bold mb-3">
+     Nochevieja en La Última Copa
+    </h1>
+    <p class="fs-4 text-warning">
+     La última copa del año, en tu garito de siempre.
+    </p>
+    <p class="lead text-light mx-auto mb-4" style="max-width: 680px;">
+     Despide 2026 con las doce uvas, campanadas en directo, cotillón, brindis de medianoche, karaoke de «Dale Comba» y música de bar hasta las 07:00 del 1 de enero.
+    </p>
+    
+    
+    <div class="row justify-content-center g-2 my-4" style="max-width: 480px; margin: auto;">
+     
+     <div class="col-3">
+      <div class="bg-dark border border-warning border-opacity-25 text-light p-2 rounded">
+       <h3 class="text-warning mb-0" id="dias">
+        00
+       </h3>
+       <small>
+        Días
+       </small>
+      </div>
+     </div>
+     <div class="col-3">
+      <div class="bg-dark border border-warning border-opacity-25 text-light p-2 rounded">
+       <h3 class="text-warning mb-0" id="horas">
+        00
+       </h3>
+       <small>
+        Horas
+       </small>
+      </div>
+     </div>
+     <div class="col-3">
+      <div class="bg-dark border border-warning border-opacity-25 text-light p-2 rounded">
+       <h3 class="text-warning mb-0" id="minutos">
+        00
+       </h3>
+       <small>
+        Min
+       </small>
+      </div>
+     </div>
+     <div class="col-3">
+      <div class="bg-dark border border-warning border-opacity-25 text-light p-2 rounded">
+       <h3 class="text-warning mb-0" id="segundos">
+        00
+       </h3>
+       <small>
+        Seg
+       </small>
+      </div>
+     </div>
+    </div>
+    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mt-4">
+     <a class="btn btn-warning fw-bold btn-lg px-4" href="reservas.html">
+      Reservar mi Entrada Dorada
+     </a>
+     <a class="btn btn-outline-warning btn-lg px-4" href="nochevieja.html">
+      Ver Programa de Nochevieja
+     </a>
+    </div>
+   </div>
+  </header>
+  <section class="container py-5">
+   <h2 class="text-center fw-bold mb-5">
+    ¿Por qué celebrar la
+    <span class="text-warning">
+     Nochevieja
+    </span>
+    aquí?
+   </h2>
+   <div class="row g-4">
+    
+    <div class="col-12 col-sm-6 col-md-4">
+     
+     <div class="card h-100 bg-dark border text-light p-3">
+      
+      <img alt="Portada" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-portada.jpg" style="height:245px;"/>
+      <div class="card-body text-center">
+       <i class="bi bi-snow2 display-4 text-warning mb-3">
+       </i>
+       <h4 class="card-title">
+        Cotillón Dorado &amp; Glitter Bar
+       </h4>
+       <p class="card-text text-secondary">
+        Recibe tu bolsa de cotillón, pulsera dorada y maquillaje brillante.
+       </p>
+       <a class="btn btn-outline-warning btn-sm mt-2" href="local.html">
+        Ver el Garito
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+     <div class="card h-100 bg-dark border text-light p-3">
+      <img alt="Uvas" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-uvas.jpg" style="height:245px;"/>
+      <div class="card-body text-center">
+       <i class="bi bi-gift-fill display-4 text-warning mb-3">
+       </i>
+       <h4 class="card-title">
+        Las doce uvas y campanadas
+       </h4>
+       <p class="card-text text-secondary">
+        A medianoche, doce uvas, campanadas en directo, brindis y lluvia de confeti.
+       </p>
+       <a class="btn btn-outline-warning btn-sm mt-2" href="nochevieja.html">
+        Ver Horarios
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="col-12 col-sm-6 col-md-4">
+     <div class="card h-100 bg-dark border text-light p-3">
+      <img alt="Recena" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-recena.jpg" style="height:245px;"/>
+      <div class="card-body text-center">
+       <i class="bi bi-cup-straw display-4 text-warning mb-3">
+       </i>
+       <h4 class="card-title">
+        Barra Libre + Churros a las 5
+       </h4>
+       <p class="card-text text-secondary">
+        Copas de primeras marcas, cócteles de fiesta con brillo dorado y chocolate caliente con churros de madrugada.
+       </p>
+       <a class="btn btn-outline-warning btn-sm mt-2" href="carta.html">
+        Ver Carta
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="container my-5" id="invitado-especial">
+   <div class="card bg-dark border-secondary">
+    <div class="card-body p-4 p-md-5">
+     <div class="row align-items-center g-4">
+      <div class="col-md-8">
+       <span class="badge text-bg-warning mb-3">
+        Invitados especiales
+       </span>
+       <h2 class="display-6 fw-bold text-warning">
+        Camarón de la Isla, El Fary y Canelita
+       </h2>
+       <p class="lead">
+        Un homenaje al flamenco y la rumba con tres grandes artistas para empezar 2027 con ritmo.
+       </p>
+       <p class="text-body-secondary">
+        Homenaje ficticio para este proyecto académico. Imagen generada por IA; no representa una actuación real.
+       </p>
+       <a class="btn btn-outline-warning" href="https://www.youtube.com/watch?v=wFqszt9IEpI" rel="noopener noreferrer" target="_blank">
+        Escuchar Dale Comba
+       </a>
+      </div>
+      <div class="col-md-4 text-center">
+       <img alt="Homenaje a Camarón de la Isla, El Fary y Canelita" class="img-fluid rounded" src="img/invitados-especiales.jpg"/>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <footer class="bg-black text-secondary py-4 border-top border-secondary mt-5 text-center">
+   <p class="mb-0">
+    Prohibida la entrada a menores de 18 años, salvo niños de hasta 10 años acompañados de familia numerosa (entrada gratuita).
+   </p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script>
+   const navidad = new Date("2026-12-31T22:30:00+01:00").getTime();
+    setInterval(() => {
+      const diff = navidad - new Date().getTime();
+      if (diff > 0) {
+        document.getElementById("dias").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+        document.getElementById("horas").innerText = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        document.getElementById("minutos").innerText = Math.floor((diff / 1000 / 60) % 60);
+        document.getElementById("segundos").innerText = Math.floor((diff / 1000) % 60);
+      }
+    }, 1000);
+  </script>
+  
+  <script>
+   function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'es',includedLanguages:'es,en,zh-CN,hi,ar,ru,fr',autoDisplay:false},'google_translate_element');}
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+  </script>
+  <script>
+   function elegirIdioma(c){if(c==='es'){document.cookie='googtrans=/es/es; path=/';location.reload();return;}var e=document.querySelector('.goog-te-combo');if(e){e.value=c;e.dispatchEvent(new Event('change'));}else{alert('El traductor aún no está disponible. Comprueba tu conexión.');}}
+  </script>
+ </body>
+</html>
