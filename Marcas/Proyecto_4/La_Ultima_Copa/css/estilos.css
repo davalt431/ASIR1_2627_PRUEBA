@@ -1,0 +1,40 @@
+
+:root, [data-bs-theme="dark"] {
+  --bs-warning: #d6a354;
+  --bs-warning-rgb: 214, 163, 84;
+  --bs-body-bg: #211d19;
+  --bs-body-bg-rgb: 33, 29, 25;
+  --bs-body-color: #f2eee8;
+  --bs-body-color-rgb: 242, 238, 232;
+  --bs-secondary-color: #c6bdb2;
+  --bs-border-color: #51483f;
+  --bs-link-color: #d6a354;
+  --bs-link-hover-color: #ebc58b;
+  --bs-body-font-family: Arial, Helvetica, sans-serif;
+}
+body { background-color: #211d19; }
+h1, h2, h3, .navbar-brand { font-family: Arial, Helvetica, sans-serif; letter-spacing: normal; }
+* { text-shadow: none !important; }
+.navbar.bg-black { background: #29231e !important; border-bottom: 1px solid #66513b !important; }
+.navbar-brand { color: #d6a354 !important; font-weight: 700; }
+.navbar .nav-link { font-weight: 400; }
+.navbar .nav-link:hover { color: #ebc58b; }
+.bg-dark { background-color: #302923 !important; }
+.bg-black { background-color: #1a1714 !important; }
+.card, .list-group-item, .accordion-item { border-color: #51483f !important; }
+.card, .shadow, .shadow-sm, .shadow-lg { box-shadow: none !important; }
+.btn-warning { --bs-btn-bg: #d6a354; --bs-btn-border-color: #d6a354; --bs-btn-hover-bg: #ebc58b; --bs-btn-hover-border-color: #ebc58b; --bs-btn-color: #211d19; }
+.btn-outline-warning { --bs-btn-color: #d6a354; --bs-btn-border-color: #d6a354; --bs-btn-hover-bg: #d6a354; --bs-btn-hover-border-color: #d6a354; }
+.hero-templo { min-height: 60vh; padding: 3rem 0; background: linear-gradient(rgba(20,17,14,.68), rgba(20,17,14,.68)), url('../img/ny-portada.jpg') center / cover; border-bottom: 1px solid #66513b; }
+.carousel-caption { color: white; bottom: 2rem; }
+.neon { color: #d6a354; border: 1px solid #66513b; border-radius: .375rem; padding: .35rem .75rem; display: inline-block; font-weight: 600; }
+.pizarra { background: #29312c; color: #f2eee8; border: 1px solid #51483f; border-radius: .375rem; }
+.pizarra h2, .pizarra h3, .pizarra h4 { color: #f2eee8; }
+.pizarra .tiza-titulo { border-bottom: 1px solid #777; padding-bottom: .5rem; }
+.pizarra .text-secondary, .pizarra .text-body-secondary { color: #d0d5d0 !important; }
+.pizarra ol li, .pizarra ul li { margin-bottom: .45rem; }
+.premio-chapa { background: #d6a354; color: #211d19; border-radius: .375rem; width: 130px; min-height: 110px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.premio-chapa strong { font-size: 2rem; }
+.premio-chapa small { font-weight: 700; }
+footer { padding-bottom: 5rem !important; background: #1a1714 !important; border-top: 1px solid #66513b !important; }
+.list-group-item.pizarra { border: 1px solid #51483f !important; margin: .75rem 0; }

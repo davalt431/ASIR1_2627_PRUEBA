@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html data-bs-theme="dark" lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Entrada Dorada Nochevieja | La Última Copa
+  </title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="css/estilos.css" rel="stylesheet"/>
+ </head>
+ <body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary sticky-top">
+   
+   <div class="container">
+    
+    <a class="navbar-brand fw-bold text-warning d-flex align-items-center" href="index.html">
+     <img src="img/logo.jpg" alt="Logo" height="50" class="me-2">
+     <span>La Última Copa</span>
+    </a>
+    
+    <button aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#menuPrincipal" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+     <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+      <li class="nav-item">
+       
+       <a class="nav-link" href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="local.html">
+        El local
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="carta.html">
+        Carta de Nochevieja
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="nochevieja.html">
+        Fiesta de Nochevieja
+       </a>
+      </li>
+      <li class="nav-item ms-lg-3">
+       
+       <a class="btn btn-warning fw-bold btn-sm px-3" href="reservas.html">
+        Reservar Entrada
+       </a>
+      </li>
+     </ul>
+    </div>
+    
+    <div class="dropdown ms-lg-3 notranslate">
+     <button class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="dropdown" type="button">
+      <i class="bi bi-globe">
+      </i>
+      Idioma / Language
+     </button>
+     <div class="dropdown-menu dropdown-menu-end p-3">
+      <div id="google_translate_element" style="display:none">
+      </div>
+      <div class="d-grid gap-1 mt-2">
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('es')" type="button">
+        Español
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('en')" type="button">
+        Inglés
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('zh-CN')" type="button">
+        Chino
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('hi')" type="button">
+        Hindi
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('ar')" type="button">
+        Árabe
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('ru')" type="button">
+        Ruso
+       </button>
+       <button class="btn btn-sm btn-outline-warning text-start" onclick="elegirIdioma('fr')" type="button">
+        Francés
+       </button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </nav>
+  <main class="container py-5">
+   
+   <div class="alert alert-warning text-center" role="alert">
+    Todas las entradas incluyen doce uvas, cotillón y brindis de medianoche. 31 de diciembre de 2026.
+   </div>
+   <div class="text-center mb-5">
+    
+    <h1 class="fw-bold">
+     Pilla tu
+     <span class="text-warning">
+      Entrada Dorada de Nochevieja
+     </span>
+    </h1>
+    <p class="text-secondary">
+     Reserva tu pulsera anticipada antes de que se agote el cupo para Nochevieja.
+    </p>
+   </div>
+   
+   <div class="row g-4 mb-5">
+    
+    <div class="col-md-6 col-xl-3">
+     
+     <div class="card bg-dark border text-light h-100 text-center p-3 ">
+      
+      <img alt="Cotillón" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-cotillon.jpg" style="height:200px;"/>
+      <div class="card-body">
+       
+       <h5 class="text-warning">
+        Entrada Normal
+       </h5>
+       <h2 class="display-5 fw-bold text-warning my-3">
+        28€
+       </h2>
+       <ul class="list-unstyled text-secondary small mb-0">
+          <li>
+           ✓ Barra libre hasta las 03:00 (combinados clásicos)
+          </li>
+          <li>
+           ✓ Doce uvas, cotillón y brindis
+          </li>
+          <li>
+           ✗ Sin entrada rápida, ropero ni recena
+          </li>
+       </ul>
+      </div>
+      <button class="btn btn-outline-warning" onclick="document.querySelector('#modalidad').value='individual'; actualizar(); document.querySelector('#formPassOro').scrollIntoView()">
+       Seleccionar
+      </button>
+     </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+     <div class="card bg-dark border text-light h-100 text-center p-3 border-warning">
+      <img alt="Global Pass" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-vip.jpg" style="height:200px;"/>
+      <div class="card-body">
+       
+       <span class="badge bg-warning text-dark mb-2 fw-bold">
+        TODO INCLUIDO
+       </span>
+       <h5 class="text-warning">
+        Global Pass
+       </h5>
+       <h2 class="display-5 fw-bold text-warning my-3">
+        45€
+       </h2>
+       <ul class="list-unstyled text-secondary small mb-0">
+          <li>
+           ✓ Barra libre toda la noche + cócteles de la casa y chupitos
+          </li>
+          <li>
+           ✓ Entrada rápida sin cola + ropero
+          </li>
+          <li>
+           ✓ Recena de churros, Glitter Bar y photocall
+          </li>
+          <li>
+           ✓ Turno asegurado en el karaoke «Dale Comba»
+          </li>
+       </ul>
+      </div>
+      <button class="btn btn-outline-warning" onclick="document.querySelector('#modalidad').value='global'; actualizar(); document.querySelector('#formPassOro').scrollIntoView()">
+       Seleccionar
+      </button>
+     </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+     <div class="card bg-dark border text-light h-100 text-center p-3 ">
+      <img alt="Grupo" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-pista.jpg" style="height:200px;"/>
+      <div class="card-body">
+       <span class="badge bg-warning text-dark mb-2 fw-bold">
+        EL FAVORITO DE LOS GRUPOS
+       </span>
+       <h5 class="text-warning">
+        Entrada Grupo (4 Pers.)
+       </h5>
+       <h2 class="display-5 fw-bold text-warning my-3">
+        96€
+       </h2>
+       <ul class="list-unstyled text-secondary small mb-0">
+          <li>
+           ✓ 4 Pulseras con Barra Libre (24€/pers)
+          </li>
+          <li>
+           ✓ Entrada rápida sin esperar cola
+          </li>
+          <li>
+           ✓ 4 bolsas de cotillón y doce uvas por persona
+          </li>
+       </ul>
+      </div>
+      <button class="btn btn-outline-warning" onclick="document.querySelector('#modalidad').value='trineo'; actualizar(); document.querySelector('#formPassOro').scrollIntoView()">
+       Seleccionar
+      </button>
+     </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+     <div class="card bg-dark border text-light h-100 text-center p-3 ">
+      <img alt="Palco" class="object-fit-cover rounded mb-3 w-100 img-fluid" loading="lazy" src="img/ny-barra.jpg" style="height:200px;"/>
+      <div class="card-body">
+       
+       <h5 class="text-warning">
+        Palco Dorado VIP (5 Pers.)
+       </h5>
+       <h2 class="display-5 fw-bold text-warning my-3">
+        185€
+       </h2>
+       <ul class="list-unstyled text-secondary small mb-0">
+          <li>
+           ✓ Sofá reservado junto a la barra
+          </li>
+          <li>
+           ✓ 1 Botella Premium + Bandeja dulces Nochevieja
+          </li>
+          <li>
+           ✓ 5 Global Pass incluidos
+          </li>
+       </ul>
+      </div>
+      <button class="btn btn-outline-warning" onclick="document.querySelector('#modalidad').value='vip'; actualizar(); document.querySelector('#formPassOro').scrollIntoView()">
+       Seleccionar
+      </button>
+     </div>
+    </div>
+   </div>
+   <div class="table-responsive mb-4">
+    <table class="table table-dark table-bordered table-striped align-middle text-center mb-0">
+     <caption class="text-warning caption-top fw-bold">
+      Entrada Normal frente a Global Pass
+     </caption>
+     <thead>
+      <tr>
+       <th class="text-start">
+        Qué incluye
+       </th>
+       <th>
+        Normal · 28€
+       </th>
+       <th class="text-warning">
+        Global Pass · 45€
+       </th>
+      </tr>
+     </thead>
+     <tbody>
+      <tr><td class="text-start">Barra libre</td><td>Hasta las 03:00</td><td>Toda la noche</td></tr>
+      <tr><td class="text-start">Combinados clásicos</td><td>✓</td><td>✓</td></tr>
+      <tr><td class="text-start">Cócteles de la casa y chupitos</td><td>✗</td><td>✓</td></tr>
+      <tr><td class="text-start">Doce uvas, cotillón y brindis</td><td>✓</td><td>✓</td></tr>
+      <tr><td class="text-start">Entrada rápida sin cola</td><td>✗</td><td>✓</td></tr>
+      <tr><td class="text-start">Ropero</td><td>✗</td><td>✓</td></tr>
+      <tr><td class="text-start">Recena de churros</td><td>✗</td><td>✓</td></tr>
+      <tr><td class="text-start">Glitter Bar y photocall</td><td>✗</td><td>✓</td></tr>
+      <tr><td class="text-start">Karaoke «Dale Comba»</td><td>Si queda hueco</td><td>Turno asegurado</td></tr>
+     </tbody>
+    </table>
+   </div>
+   
+   <div class="alert alert-success d-flex align-items-center gap-3 mb-5" role="alert">
+    <i class="bi bi-people-fill fs-2">
+    </i>
+    <div>
+     <strong>
+      Familias numerosas:
+     </strong>
+     20 % de descuento en todas las entradas y niños de hasta 10 años gratis. Se presenta el título de familia numerosa en la puerta.
+    </div>
+   </div>
+   <div class="row justify-content-center">
+    
+    <div class="col-lg-8">
+     <div class="bg-dark border border-warning border-opacity-25 text-light p-4 p-md-5 rounded">
+      <h3 class="mb-4 text-warning">
+       Reserva tu entrada: Nochevieja 2027
+      </h3>
+      <form id="formPassOro">
+       <div class="row g-3">
+        <div class="col-md-6">
+         <label class="form-label">
+          Tu nombre o apodo
+         </label>
+         
+         <input class="form-control" id="nombre" placeholder="Ej. Sofía" required="" type="text"/>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label">
+          Correo electrónico
+         </label>
+         <input class="form-control" id="correo" placeholder="sofia@ejemplo.com" required="" type="email"/>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label" for="cantidad">
+          Cantidad de pases o packs
+         </label>
+         <input class="form-control" id="cantidad" max="10" min="1" required="" type="number" value="1"/>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label" for="telefono">
+          Teléfono (opcional)
+         </label>
+         <input class="form-control" id="telefono" type="tel"/>
+        </div>
+        <div class="col-md-6">
+         
+         <div class="form-check form-switch mt-md-4 pt-md-2">
+          <input class="form-check-input" id="familia" role="switch" type="checkbox"/>
+          <label class="form-check-label" for="familia">
+           Somos familia numerosa (−20 %)
+          </label>
+         </div>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label" for="ninos">
+          Niños de hasta 10 años (gratis)
+         </label>
+         <input class="form-control" disabled="" id="ninos" max="6" min="0" type="number" value="0"/>
+         <div class="form-text">
+          Solo con familia numerosa. Presenta el título en la puerta.
+         </div>
+        </div>
+        
+        <div class="col-12">
+         <div aria-live="polite" class="alert alert-warning" id="total">
+         </div>
+         <small>
+          Reserva de demostración: no se realiza ningún cobro ni envío de correo.
+         </small>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label">
+          Elige tu modalidad
+         </label>
+         
+         <select class="form-select" id="modalidad" required="">
+          <option value="individual">
+           Entrada Normal (28€)
+          </option>
+          <option value="global">
+           Global Pass (45€)
+          </option>
+          <option value="trineo">
+           Entrada Grupo 4 Personas (96€)
+          </option>
+          <option value="vip">
+           Palco Dorado VIP 5 Personas (185€)
+          </option>
+         </select>
+        </div>
+        <div class="col-md-6">
+         <label class="form-label">
+          Tu canción favorita (Opcional)
+         </label>
+         <input class="form-control" placeholder="Ej. Dale Comba" type="text"/>
+        </div>
+        <div class="col-12">
+         <div class="form-check">
+          <input class="form-check-input" id="edadCheck" required="" type="checkbox"/>
+          <label class="form-check-label small" for="edadCheck">
+           Confirmo que todos los adultos del grupo tenemos 18 años o más. Los únicos menores serán niños de hasta 10 años de una familia numerosa.
+          </label>
+         </div>
+        </div>
+        <div class="col-12 mt-4">
+         <button class="btn btn-warning fw-bold w-100 py-2 fs-5" type="submit">
+          Reservar mi Entrada Dorada
+         </button>
+        </div>
+       </div>
+      </form>
+     </div>
+    </div>
+   </div>
+  </main>
+  
+  <div class="modal fade" id="modalPassOro" tabindex="-1">
+   <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark border border-warning border-opacity-25 text-light">
+     <div class="modal-header border-secondary">
+      <h5 class="modal-title text-warning">
+       Solicitud de reserva de demostración
+      </h5>
+      <button class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <p id="resumen">
+      </p>
+      <p>
+       Esta solicitud es una simulación académica. No confirma plazas reales ni envía correos.
+      </p>
+      <button class="btn btn-outline-warning" onclick="descargar()">
+       Descargar justificante
+      </button>
+     </div>
+     <div class="modal-footer border-secondary">
+      <button class="btn btn-warning fw-bold" data-bs-dismiss="modal" type="button">
+       ¡Feliz 2027 y a bailar!
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <footer class="bg-black text-secondary py-4 border-top border-secondary mt-5 text-center">
+   <p class="mb-0">
+    Prohibida la entrada a menores de 18 años, salvo niños de hasta 10 años acompañados de familia numerosa (entrada gratuita).
+   </p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script>
+   const tarifas={individual:[28,1],global:[45,1],trineo:[96,4],vip:[185,5]}; const DESCUENTO_FAMILIA=0.20; const f=document.getElementById('formPassOro'); let comprobante=''; const euros=v=>v.toLocaleString('es-ES',{minimumFractionDigits:0,maximumFractionDigits:2}); function actualizar(){const [precio,personas]=tarifas[document.getElementById('modalidad').value]; const n=Number(document.getElementById('cantidad').value)||0; const fam=document.getElementById('familia').checked; const campoNinos=document.getElementById('ninos'); campoNinos.disabled=!fam; if(!fam){campoNinos.value=0;} const ninos=fam?(Number(campoNinos.value)||0):0; const bruto=precio*n; const desc=fam?bruto*DESCUENTO_FAMILIA:0; let texto=`Total: ${euros(bruto-desc)} € · ${personas*n} adultos`; if(ninos>0){texto+=` + ${ninos} niño${ninos>1?'s':''} gratis`;} if(fam){texto+=` · Descuento familia numerosa: −${euros(desc)} €`;} document.getElementById('total').textContent=texto; } f.addEventListener('input',actualizar); actualizar(); f.addEventListener('submit',e=>{e.preventDefault(); const codigo='TD-'+Date.now().toString(36).toUpperCase(); comprobante=codigo+' | '+document.getElementById('nombre').value+' | '+document.getElementById('total').textContent+' | DEMOSTRACIÓN';document.getElementById('resumen').textContent=comprobante;new bootstrap.Modal(document.getElementById('modalPassOro')).show();}); function descargar(){const u=URL.createObjectURL(new Blob([comprobante],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download='reserva-demo.txt';a.click();URL.revokeObjectURL(u);}
+  </script>
+  
+  <script>
+   function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'es',includedLanguages:'es,en,zh-CN,hi,ar,ru,fr',autoDisplay:false},'google_translate_element');}
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+  </script>
+  <script>
+   function elegirIdioma(c){if(c==='es'){document.cookie='googtrans=/es/es; path=/';location.reload();return;}var e=document.querySelector('.goog-te-combo');if(e){e.value=c;e.dispatchEvent(new Event('change'));}else{alert('El traductor aún no está disponible. Comprueba tu conexión.');}}
+  </script>
+ </body>
+</html>
